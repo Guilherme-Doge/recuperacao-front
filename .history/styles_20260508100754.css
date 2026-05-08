@@ -1,0 +1,304 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+:root {
+    --main-color: #016464;
+    --main-color-transparent: #01646450;
+    --paragraph-color: #3F4948;
+    --shadow-color: #bec9c8a6;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: "Plus Jakarta Sans", sans-serif;;
+}
+
+/*
+===============================================================================
+Componentes HTML
+===============================================================================
+*/
+
+body {
+    padding: 1.375rem 0 0 0;
+}
+
+header {
+    padding: 0 1.5rem 1.5rem 1.5rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 0.0625rem 1px var(--shadow-color);
+}
+
+section {
+    padding: 5rem 1.5rem;
+}
+
+footer {
+    background-color: #EAE8E7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5rem 1.5rem;
+    gap: 2.5rem;
+    color: #3F4948;
+    font-size: 0.875rem;
+}
+
+section img {
+    border-radius: 0.75rem;
+    max-width: 100%;
+    height: auto;
+}
+
+/*
+===============================================================================
+IDs
+===============================================================================
+*/
+
+#our-services {
+    background-color: #F5F3F3;
+}
+
+/*
+===============================================================================
+Classes Utilitárias
+===============================================================================
+*/
+
+.invisible-on-mobile {
+    display: none;
+}
+
+.flex-row {
+    display: flex;
+    flex-direction: row;
+}
+
+.logo {
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--main-color);
+    letter-spacing: 0;
+    line-height: 2rem;
+    display: flex;
+    flex-direction: row;
+    max-width: 100%;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+/*
+===============================================================================
+Classes HTML
+===============================================================================
+*/
+
+.paragraph {
+    text-align: center;
+    font-family: "Newsreader", serif;
+    font-size: 1.25rem;
+    line-height: 2rem;
+    color: var(--paragraph-color);
+}
+
+.presentation {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.highlighted-paragraph {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: bold;
+    padding: 3rem 2.5rem 1.5rem 2.5rem;
+    font-size: 3rem;
+    width: 100%;
+    letter-spacing: -0.96px;
+    line-height: 57.6px
+}
+
+.hero-paragraph {
+    padding: 0 1.5rem 3.5rem 1.5rem;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+.card {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 1px 1px var(--shadow-color);
+}
+
+.logo-img {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.buttons a {
+    width: 80%;
+    text-align: center;
+    padding: 0.75rem 0;
+    text-decoration: none;
+    border-radius: 3rem;
+}
+
+.btn {
+    background-color: var(--main-color);
+    color: white;
+}
+
+.btn-2 {
+    color: var(--main-color);
+    border: solid 2px var(--main-color);
+}
+
+.card-img {
+    background-color: var(--main-color-transparent);
+    padding: 1.5rem;
+    width: fit-content;
+    height: fit-content;
+    border-radius: 100%;
+}
+
+.card-title {
+    font-size: 1.5rem;
+    margin: 0.75rem 0;
+}
+
+.card .paragraph {
+    margin: 0 -0.5rem 2rem -0.5rem;
+}
+
+.card div {
+    gap: 0.25rem;
+}
+
+.card a {
+    color: var(--main-color);
+    text-decoration: none;
+    line-height: 1rem;
+}
+
+.card div img {
+    height: 0.75rem;
+    width: 0.75rem;
+    align-self: center;
+}
+
+#about-our-clynic p {
+    text-align: left;
+}
+
+#about-our-clynic div div {
+    display: flex;
+    flex-direction: row;
+}
+
+#about-our-clynic div img {
+    width: 1.375rem 1.5rem;
+    background-color: var(--main-color-transparent);
+    padding: 0.5rem;
+}
+
+#about-our-clynic div div div {
+    display: flex;
+    flex-direction: column;
+}
+
+#clynic-image {
+    box-shadow: 1px 1px var(--shadow-color);
+}
+
+.contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.contact img {
+    width: 0.75rem;
+    height: auto;
+}
+
+.legal-reasons {
+    display: flex;
+    flex-direction: row;
+    gap: 1.25rem
+}
+
+.copyright {
+    max-width: 100%;
+    text-align: center;
+}
+
+/*
+===============================================================================
+Media Queries
+===============================================================================
+*/
+
+@media (min-width: 1024px) {
+        /*
+    ===============================================================================
+    Componentes HTML
+    ===============================================================================
+
+    /*
+    ===============================================================================
+    IDs
+    ===============================================================================
+    */
+
+    /*
+    ===============================================================================
+    Classes Utilitárias
+    ===============================================================================
+    */
+
+    .invisible-on-desktop {
+        display: none;
+    }
+    
+    .invisible-on-mobile {
+        display: inline-flex;
+    }
+
+    /*
+    ===============================================================================
+    Classes HTML
+    ===============================================================================
+    */
+
+    .buttons {
+        display: flex;
+        flex-direction: row;
+    }
+}
